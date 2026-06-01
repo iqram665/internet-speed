@@ -1,0 +1,205 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0b0c10;
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 1000px; /* 3D To enhance the effect */
+}
+
+.title {
+    font-style: italic;
+    font-weight: 300;
+    font-size: 32px;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+
+/* 3D animation container */
+.speedometer-container {
+    transform-style: preserve-3d;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* main speed meter body */
+.speedometer {
+    width: 260px;
+    height: 260px;
+    border: 3px dashed #333; /* মিটারের চারপাশের স্কেল ড্যাশ */
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+    background: radial-gradient(circle, #1f2833 0%, #0b0c10 80%);
+}
+
+/* Inner circle where 124 is written*/
+.inner-circle {
+    width: 110px;
+    height: 110px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0b0c10;
+    z-index: 5;
+    box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.speed-number {
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+/* main speed meter needle */
+.needle {
+    position: absolute;
+    width: 3px;
+    height: 120px;
+    background: linear-gradient(to top, #fff 70%, transparent);
+    bottom: 50%;
+    left: calc(50% - 1.5px);
+    transform-origin: bottom center;
+    transform: rotate(20deg); /*According to the angle of the screenshot*/
+    z-index: 3;
+}
+
+/* Left side neon cyan/blue glowing arc */
+.glow-arc {
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    border: 8px solid transparent;
+    border-left: 8px solid #45f3ff; /* নিওন কালার */
+    filter: blur(4px) drop-shadow(0 0 15px #45f3ff);
+    transform: rotate(-30deg);
+    opacity: 0.6;
+}body {
+    margin: 0;
+    padding: 0;
+    background-color: #0b0c10;
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 1000px;
+}
+
+.title {
+    font-style: italic;
+    font-weight: 300;
+    font-size: 32px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.speedometer-container {
+    transform-style: preserve-3d;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.speedometer {
+    width: 260px;
+    height: 260px;
+    border: 3px dashed #333;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #1f2833 0%, #0b0c10 80%);
+}
+
+.inner-circle {
+    width: 130px;
+    height: 130px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #0b0c10;
+    z-index: 5;
+    box-shadow: inset 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+.speed-number {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.unit {
+    font-size: 14px;
+    color: #45f3ff;
+    font-weight: bold;
+    margin-top: -2px;
+}
+
+.needle {
+    position: absolute;
+    width: 4px;
+    height: 120px;
+    background: linear-gradient(to top, #ff3366 70%, transparent);
+    bottom: 50%;
+    left: calc(50% - 2px);
+    transform-origin: bottom center;
+    transform: rotate(-120deg); /* Initially the fork will be at zero at the far left*/
+    z-index: 3;
+    transition: transform 0.2s ease-out;
+}
+
+.glow-arc {
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    border: 8px solid transparent;
+    border-left: 8px solid #45f3ff;
+    filter: blur(4px) drop-shadow(0 0 15px #45f3ff);
+    transform: rotate(-30deg);
+    opacity: 0.6;
+}
+
+/* Start button style */
+#start-btn {
+    margin-top: 40px;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #0b0c10;
+    background-color: #45f3ff;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(69, 243, 255, 0.4);
+    transition: 0.3s;
+}
+
+#start-btn:hover {
+    background-color: #fff;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Internet Speedometer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="title">Internet Speed Test</h1>
+
+    <div class="speedometer-container" id="s">
+        <div class="speedometer" id="c">
+            <div class="inner-circle">
+                <span class="speed-number" id="speed">0</span>
+                <span class="unit">Mbps</span>
+            </div>
+            
+            <div class="needle" id="needle"></div>
+            <div class="glow-arc"></div>
+        </div>
+    </div>
+
+    <button id="start-btn">Start Speed Test</button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
